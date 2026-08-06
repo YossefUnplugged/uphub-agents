@@ -6,8 +6,8 @@
   "routes": [
     {
       "glob": "apps/admin_backend/src/trpc/routes/**",
-      "skills": ["admin-routing", "admin-api-design"],
-      "hint": "tRPC ROUTE file. Keep it thin: validate input with a Zod schema, delegate the work to the matching controller in trpc/controllers/, and throw a typed TRPCError on failure. A new/changed procedure usually also needs a controller and a shared type in libs/admin-types. Patterns: admin-routing + admin-api-design."
+      "skills": ["admin-routing", "admin-api-design", "register-aaa-routes"],
+      "hint": "tRPC ROUTE file. Keep it thin: validate input with a Zod schema, delegate the work to the matching controller in trpc/controllers/, and throw a typed TRPCError on failure. A new/changed procedure usually also needs a controller and a shared type in libs/admin-types. A NEW or RENAMED procedure also needs an AAA action row, or the middleware denies it — and that failure is silent: the screen loads and the feature just does nothing. The method is the PROCEDURE KIND, not the openapi meta (.query()=GET, .mutation()=POST). Use register-aaa-routes to register it. Patterns: admin-routing + admin-api-design + register-aaa-routes."
     },
     {
       "glob": "apps/admin_backend/src/trpc/controllers/**",

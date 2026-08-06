@@ -1,7 +1,7 @@
 ---
 tags: [agent-ecosystem, routing, skills]
 status: built
-updated: 2026-06-17
+updated: 2026-08-06
 source-of-truth: rules/routing.json (synced → .claude/context/routing.json) + hooks/route-on-touch.mjs + the `hooks` key in .claude/settings.json
 ---
 
@@ -22,7 +22,7 @@ Routing table — canonical: **`rules/routing.json`** in this repo (synced by `s
 
 | Path glob (file being edited) | Inject (skills named in the hint) |
 |---|---|
-| `apps/admin_backend/src/trpc/routes/**` | admin-routing + admin-api-design |
+| `apps/admin_backend/src/trpc/routes/**` | admin-routing + admin-api-design + register-aaa-routes |
 | `apps/admin_backend/src/trpc/controllers/**` | admin-api-design + admin-services |
 | `apps/admin_backend/src/redis/**` | admin-caching |
 | `apps/admin_backend/src/{rabbitMQ,utils,MicrosoftGraph}/**` | admin-services |

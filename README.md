@@ -109,6 +109,7 @@ uphub-agents/
 │   └── routing.json         # NICHE · path-glob → skill map
 ├── skills/                  # NICHE · domain skills (admin-* = the admin niche)
 │   ├── admin-api-design/ … admin-testing/   #   tRPC/React/Redux/MUI patterns
+│   ├── register-aaa-routes/ #   operator procedure + its script (AAA action registration)
 │   └── unplugged-design/    #   brand/design layer
 ├── config/
 │   ├── targets.json         # NICHE · each target repo: path, checks, conventions, onboarded flag
