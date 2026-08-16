@@ -26,7 +26,7 @@ Routing table — canonical: **`rules/routing.json`** in this repo (synced by `s
 | `apps/admin_backend/src/trpc/controllers/**` | admin-api-design + admin-services |
 | `apps/admin_backend/src/redis/**` | admin-caching |
 | `apps/admin_backend/src/{rabbitMQ,utils,MicrosoftGraph}/**` | admin-services |
-| `apps/admin_client/src/components/**` | admin-components + admin-design + admin-errors |
+| `apps/admin_client/src/components/**` | admin-components + admin-design + admin-errors + review-lenses |
 | `apps/admin_client/src/**/*[Ss]tyles.ts` | admin-design (the AAA-sourced design system) |
 | `apps/admin_client/src/**/{forms,*Form}*/**` | admin-forms |
 | `apps/admin_client/src/redux/**` | admin-state |

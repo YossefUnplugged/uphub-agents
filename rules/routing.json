@@ -26,8 +26,8 @@
     },
     {
       "glob": "apps/admin_client/src/components/**",
-      "skills": ["admin-components", "admin-design", "admin-errors"],
-      "hint": "React component (MUI + tss-react). Arrow function + inline destructured props + default export (see admin-conventions). Handle errors via the snackbar/error patterns. For any visual/design work use the admin-design skill — tokens lifted 1:1 from the AAA/administration UI, full code in skills/admin-design/component-recipes.md. REUSE administration/GenericTable, TableSearch, AddItemDialog before building new. Match the existing app first; never a one-off look. Patterns: admin-components + admin-design + admin-errors."
+      "skills": ["admin-components", "admin-design", "admin-errors", "review-lenses"],
+      "hint": "React component (MUI + tss-react). Arrow function + inline destructured props + default export (see admin-conventions). Handle errors via the snackbar/error patterns. READ-PATH RULE (review-lenses): a value that failed to load must never render as a confident one — `?? 0` on a count shows a failed query as a real zero, and an operator acts on it. Unknown, empty and zero must look different; if a field can be absent, say so rather than substituting. For any visual/design work use the admin-design skill — tokens lifted 1:1 from the AAA/administration UI, full code in skills/admin-design/component-recipes.md. REUSE administration/GenericTable, TableSearch, AddItemDialog before building new. Match the existing app first; never a one-off look. Patterns: admin-components + admin-design + admin-errors."
     },
     {
       "glob": "apps/admin_client/src/**/*{Styles,styles}.ts",

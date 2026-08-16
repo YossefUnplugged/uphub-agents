@@ -110,6 +110,7 @@ uphub-agents/
 ├── skills/                  # NICHE · domain skills (admin-* = the admin niche)
 │   ├── admin-api-design/ … admin-testing/   #   tRPC/React/Redux/MUI patterns
 │   ├── register-aaa-routes/ #   operator procedure + its script (AAA action registration)
+│   ├── review-lenses/       #   review passes that catch code which works and lies
 │   └── unplugged-design/    #   brand/design layer
 ├── config/
 │   ├── targets.json         # NICHE · each target repo: path, checks, conventions, onboarded flag
